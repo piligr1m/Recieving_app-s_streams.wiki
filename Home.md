@@ -3,6 +3,7 @@
 * stdout.txt
 * stdin.txt
 * stderr.txt<br>
+
 Все перенаправления происходят в стандартные файловые дескрипторы: 
 * 0 - stdin
 * 1 - stdout
